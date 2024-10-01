@@ -1,19 +1,28 @@
 This documentation provides instructions for managing environment variables and Docker containers, with secure handling of sensitive information.
 
 **Prerequisites**
-Ensure the following are installed:
+: Ensure the following are installed
 
-**AWS CLI**: For retrieving secure credentials from AWS S3.
+* **AWS CLI**: For retrieving secure credentials from AWS S3. 
 [AWS CLI Installation Guide](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
-**Docker**: For managing and running Docker containers.
-**GPG (GNU Privacy Guard)**: To decrypt .env.gpg files using a passphrase.
-[GPG Installation Guide](https://www.gnupg.org/(en)/download/index.html)
+* **Docker**: For managing and running Docker containers.
+* **GPG (GNU Privacy Guard)**: To decrypt .env.gpg files using a passphrase.[GPG Installation Guide](https://www.gnupg.org/(en)/download/index.html)
 
+
+***
 
 **Script Overview**
-This script automates several tasks:
+:This script automates several tasks
 
-1. Decrypts the .env.gpg file to generate a .env file.
-2. Downloads the passphrase from AWS S3 if it's missing.
-3. Stops any running Docker containers named backend or frontend.
-4. Builds and starts the Docker containers using docker-compose.dev.yaml.
+1. **Decrypts** the .env.gpg file to generate a .env file.
+2. **Downloads** the passphrase from AWS S3 if it's missing.
+3. **Stops** any running Docker containers named backend or frontend.
+4. **Builds** and **starts** the Docker containers using **docker-compose.dev.yaml**.
+
+
+***
+
+## # **YOU ONLY RUN TEH SCRIPT**
+ : After the necessary installation and setup, please run command in home directory
+
+`./run`
