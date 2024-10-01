@@ -5,6 +5,8 @@ This documentation provides instructions for managing environment variables and 
 
 * **AWS CLI**: For retrieving secure credentials from AWS S3. 
 [AWS CLI Installation Guide](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+* **AWS Configure**: To access AWS resources, need AWS Credentials.
+[AWS Credentials Guide](https://docs.aws.amazon.com/cli/latest/reference/configure/)
 * **Docker**: For managing and running Docker containers.
 * **GPG (GNU Privacy Guard)**: To decrypt .env.gpg files using a passphrase.[GPG Installation Guide](https://www.gnupg.org/(en)/download/index.html)
 
